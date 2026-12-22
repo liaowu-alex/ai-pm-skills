@@ -6,6 +6,8 @@
 
 Eight standalone product management skills from [Alex’s Studio](https://github.com/AlexsStudio). Take one user action from a design decision to a release check, or pick the skill that answers today's question.
 
+[Try a rewrite in Codex](#try-one-decision) without installing any skills.
+
 ## v0.2 · From a design choice to a release
 
 | Decision | Start here |
@@ -18,7 +20,20 @@ Eight standalone product management skills from [Alex’s Studio](https://github
 
 ## Try one decision
 
-> Use `$aipm-prd` and `$aipm-eval` to specify a rewrite. While waiting, the author changes “He boarded the train” to “He stepped back onto the platform.” The old suggestion arrives, “He caught the last train.” What should appear, and how do we test it?
+[Download v0.2](https://github.com/liaowu-alex/ai-pm-skills/archive/refs/tags/v0.2.zip) and unzip it. Open the folder containing `skills/` in Codex and paste this prompt.
+
+```text
+Read skills/aipm-prd/SKILL.md and skills/aipm-eval/SKILL.md.
+An author asks AI to rewrite “He boarded the train.”
+While waiting, the author changes it to “He stepped back onto the platform.”
+The AI suggests “He caught the last train.”
+
+Which sentence should stay in the draft?
+Give one rule and a table of actions, expected behavior and release blockers.
+Mark the checks as unrun. Reply in chat and leave files unchanged.
+```
+
+**Example answer · Checks not yet run**
 
 **Keep “He stepped back onto the platform” in the draft.** Show the suggestion separately, identify the earlier draft it came from and let the author review or dismiss it.
 
