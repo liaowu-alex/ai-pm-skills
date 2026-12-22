@@ -6,6 +6,8 @@
 
 Eight standalone product management skills from [Alex’s Studio](https://github.com/AlexsStudio). Take one user action from a design decision to a release check, or pick the skill that answers today's question.
 
+[Try a rewrite in Codex](#try-one-decision) without installing any skills.
+
 ## v0.2 · From a design choice to a release
 
 | Decision | Start here |
@@ -18,15 +20,30 @@ Eight standalone product management skills from [Alex’s Studio](https://github
 
 ## Try one decision
 
-> Use `$aipm-prd` and `$aipm-eval` to specify a rewrite. While waiting, the author changes “He boarded the train” to “He stepped back onto the platform.” The old suggestion arrives, “He caught the last train.” What should appear, and how do we test it?
+[Download v0.2](https://github.com/liaowu-alex/ai-pm-skills/archive/refs/tags/v0.2.zip) and unzip it. Open the folder containing `skills/` in Codex and paste this prompt.
 
-**Keep “He stepped back onto the platform” in the draft.** Show the suggestion separately, identify the earlier draft it came from and let the author review or dismiss it.
+```text
+Read skills/aipm-prd/SKILL.md and skills/aipm-eval/SKILL.md.
+An author asks AI to rewrite “He boarded the train.”
+While waiting, the author changes it to “He stepped back onto the platform.”
+The AI suggests “He caught the last train.”
+
+Which sentence should stay in the draft?
+What if the author deletes the sentence instead and keeps typing?
+Give one rule and a table of actions, expected behavior and release blockers.
+Mark the checks as unrun. Reply in chat and leave files unchanged.
+```
+
+**Example answer · Checks not yet run**
+
+**Keep the author's latest edit, including a deletion.** In the first case, “He stepped back onto the platform” stays in the draft. Show the suggestion separately and label it as based on an earlier draft.
 
 | Action | Expected behavior | Proposed release blocker |
 | --- | --- | --- |
 | The author edits while waiting | Writing can continue | The editor locks until generation finishes |
 | The old suggestion arrives | The latest text stays in place beside the suggestion | An automatic write replaces the author's edit |
 | The author dismisses the suggestion | The latest sentence remains | Dismissal restores the original sentence |
+| The author deletes the sentence and keeps typing | Show the suggestion separately. Discard leaves the draft untouched. To reinsert, the author chooses a location and confirms. | The editor restores the sentence automatically or overwrites what the author typed next |
 
 This is a proposed specification. The cases distinguish existing test coverage from checks that still need to run.
 
