@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI PM · Prompt design"
+  short_description: "Design and test prompts for text, images and tools"
+  default_prompt: "Use $aipm-prompt to choose the right prompt format for this task, write a copyable version and show how to test it."

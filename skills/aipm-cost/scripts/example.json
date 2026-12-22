@@ -1,0 +1,15 @@
+{
+  "currency": "CNY",
+  "tasks": 1500, "days": 30, "attempts": 1.2, "acceptedPct": 80, "peak": 120,
+  "apiFixed": 0,
+  "meters": [
+    {"name": "uncached input", "qty": 800, "rate": 2, "unit": 1000000},
+    {"name": "output", "qty": 200, "rate": 8, "unit": 1000000},
+    {"name": "generated video seconds", "qty": 5, "rate": 0.06, "unit": 1, "step": 1}
+  ],
+  "hours": 20, "availability": 95, "load": 80, "batch": 1, "seconds": 60, "installed": 2, "spare": 0,
+  "gpus": 1, "usable": 40, "required": 28, "p95": 85, "slo": 120,
+  "term": 24, "period": 6, "memGrowth": 20, "timeGrowth": 15, "demandGrowth": 10, "tailGrowth": 15,
+  "buy": 60000, "resale": 12000, "busyW": 700, "idleW": 150, "priceKwh": 0.8, "pue": 1.25,
+  "nodeFixed": 250, "shared": 600, "rentHour": 10, "rentHours": 720
+}

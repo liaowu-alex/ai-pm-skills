@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI PM · Evaluation and acceptance"
+  short_description: "Test features, models, agents and end-to-end workflows"
+  default_prompt: "Use $aipm-eval to select the relevant layers, write acceptance cases and define evidence and release criteria for this change."

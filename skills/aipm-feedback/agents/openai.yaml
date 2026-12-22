@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI PM · Analyze feedback"
+  short_description: "Separate reported friction from likely causes"
+  default_prompt: "Use $aipm-feedback to group this feedback by the interrupted user task and tell me what to investigate first."

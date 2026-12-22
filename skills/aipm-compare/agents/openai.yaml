@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI PM · Compare workflows"
+  short_description: "Compare what users can change and recover"
+  default_prompt: "Use $aipm-compare to compare how the same interrupted task works in two products and surface gaps in the evidence."

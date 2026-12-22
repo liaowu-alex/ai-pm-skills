@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI PM · Version a PRD"
+  short_description: "Write full PRD snapshots with traceable decisions"
+  default_prompt: "Use $aipm-prd to revise the latest full requirements, explain what changed and why, and preserve previous Markdown versions with their acceptance history."

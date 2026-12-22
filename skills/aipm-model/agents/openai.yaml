@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI PM · Model selection"
+  short_description: "Match models and tools to tasks across agents"
+  default_prompt: "Use $aipm-model to map the workflow, choose a model or tool for each role and compare end-to-end quality, cost and latency."

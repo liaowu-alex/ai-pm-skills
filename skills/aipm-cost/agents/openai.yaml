@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI PM · Cost and capacity"
+  short_description: "Compare API spend, fleet size and model upgrade limits"
+  default_prompt: "Use $aipm-cost to compare metered inference with a local deployment and identify what will force the next upgrade."

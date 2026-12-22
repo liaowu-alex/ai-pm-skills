@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI PM · Investigate a failure"
+  short_description: "Reproduce a failure and test competing causes"
+  default_prompt: "Use $aipm-failure to trace this failure to the first wrong state and propose a test that distinguishes possible causes."
