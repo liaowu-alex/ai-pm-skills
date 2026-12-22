@@ -1,6 +1,6 @@
 # AI PM Skills
 
-[![English](assets/lang-en-active.svg)](#ai-pm-skills) [![简体中文](assets/lang-zh.svg)](README.zh-CN.md)
+[![English](https://cdn.jsdelivr.net/gh/AlexsStudio/.github@d8349fe0eeea39404541ca66e1601c250e79d681/profile/assets/lang-en-active.svg)](#ai-pm-skills) [![简体中文](https://cdn.jsdelivr.net/gh/AlexsStudio/.github@d8349fe0eeea39404541ca66e1601c250e79d681/profile/assets/lang-zh.svg)](README.zh-CN.md)
 
 **The user changed their mind while the model was working. What should the product do next?**
 

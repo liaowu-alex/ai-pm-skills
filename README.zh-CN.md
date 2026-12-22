@@ -1,6 +1,6 @@
 # AI PM Skills
 
-[![English](assets/lang-en.svg)](README.md) [![简体中文](assets/lang-zh-active.svg)](#ai-pm-skills)
+[![English](https://cdn.jsdelivr.net/gh/AlexsStudio/.github@d8349fe0eeea39404541ca66e1601c250e79d681/profile/assets/lang-en.svg)](README.md) [![简体中文](https://cdn.jsdelivr.net/gh/AlexsStudio/.github@d8349fe0eeea39404541ca66e1601c250e79d681/profile/assets/lang-zh-active.svg)](#ai-pm-skills)
 
 **AI 还没回答，用户已经改了主意。产品该怎么办？**
 
