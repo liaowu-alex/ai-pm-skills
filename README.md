@@ -29,19 +29,21 @@ While waiting, the author changes it to “He stepped back onto the platform.”
 The AI suggests “He caught the last train.”
 
 Which sentence should stay in the draft?
+What if the author deletes the sentence instead and keeps typing?
 Give one rule and a table of actions, expected behavior and release blockers.
 Mark the checks as unrun. Reply in chat and leave files unchanged.
 ```
 
 **Example answer · Checks not yet run**
 
-**Keep “He stepped back onto the platform” in the draft.** Show the suggestion separately, identify the earlier draft it came from and let the author review or dismiss it.
+**Keep the author's latest edit, including a deletion.** In the first case, “He stepped back onto the platform” stays in the draft. Show the suggestion separately and label it as based on an earlier draft.
 
 | Action | Expected behavior | Proposed release blocker |
 | --- | --- | --- |
 | The author edits while waiting | Writing can continue | The editor locks until generation finishes |
 | The old suggestion arrives | The latest text stays in place beside the suggestion | An automatic write replaces the author's edit |
 | The author dismisses the suggestion | The latest sentence remains | Dismissal restores the original sentence |
+| The author deletes the sentence and keeps typing | Show the suggestion separately. Discard leaves the draft untouched. To reinsert, the author chooses a location and confirms. | The editor restores the sentence automatically or overwrites what the author typed next |
 
 This is a proposed specification. The cases distinguish existing test coverage from checks that still need to run.
 
